@@ -43,19 +43,19 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 
 ## Phase 2: Design Tokens & Global CSS (Tailwind CSS v4)
 
-- [ ] Create `app/assets/css/main.css`
-- [ ] Add `@import "tailwindcss";`
-- [ ] Define all design tokens in `@theme` per `docs/DESIGN_SYSTEM.md`:
-  - [ ] Brand, surface, text, border, tag, and timeline colors
-  - [ ] Font families (`--font-sans`, `--font-mono`)
-  - [ ] Custom responsive breakpoints (`721px` / `951px` parity or documented equivalents)
-  - [ ] Container max-width (`1180px`)
-- [ ] Add `@layer base` styles:
-  - [ ] `html` smooth scroll & `scroll-padding-top: 88px`
-  - [ ] `body` background (`--color-surface`), ink color, font family, line height
-  - [ ] `:focus-visible` outline (`3px solid #6f92ff`, `outline-offset: 4px`)
-- [ ] Add `@media (prefers-reduced-motion: reduce)` rule disabling smooth scroll and transitions
-- [ ] (Optional) Configure `Inter` webfont via `@nuxt/fonts` or verify system font stack matches desired rendering
+- [x] Create `app/assets/css/main.css`
+- [x] Add `@import "tailwindcss";`
+- [x] Define all design tokens in `@theme` per `docs/DESIGN_SYSTEM.md`:
+  - [x] Brand, surface, text, border, tag, and timeline colors
+  - [x] Font families (`--font-sans`, `--font-mono`)
+  - [x] Custom responsive breakpoints (`--breakpoint-nav: 45.0625rem` / `721px` and `--breakpoint-tablet: 59.4375rem` / `951px`)
+  - [x] Container max-width (`--container-portfolio: 73.75rem` / `1180px`)
+- [x] Add `@layer base` styles:
+  - [x] `html` smooth scroll & `scroll-padding-top: 88px`
+  - [x] `body` background (`--color-surface`), ink color, font family, line height
+  - [x] `:focus-visible` outline (`3px solid #6f92ff`, `outline-offset: 4px`)
+- [x] Add `@media (prefers-reduced-motion: reduce)` rule disabling smooth scroll and transitions
+- [x] Keep exact `"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` stack for zero external font latency and 1:1 visual parity with Phase 0 baseline (`@nuxt/fonts` remains an optional future add-on)
 
 ---
 

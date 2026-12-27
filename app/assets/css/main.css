@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Brand & Surface Colors */
+  --color-surface: #f8f9fc;
+  --color-surface-alt: #edf0f6;
+  --color-ink: #142030;
+  --color-muted: #5c6676;
+  --color-brand: #264af2;
+  --color-brand-hover: #1835cd;
+  --color-brand-deep: #223c8d;
+  --color-focus-ring: #6f92ff;
+  --color-line: #dce1ea;
+  --color-navy: #111c36;
+  --color-tint-blue: #e9edff;
+  --color-tint-icon: #eef1ff;
+  --color-tag-bg: #f2f4f8;
+  --color-tag-border: #e1e5ef;
+  --color-tag-text: #46516a;
+  --color-timeline-line: #c3cce8;
+
+  /* Responsive Breakpoints (exact parity with legacy 720px and 950px max-width rules) */
+  --breakpoint-nav: 45.0625rem; /* 721px */
+  --breakpoint-tablet: 59.4375rem; /* 951px */
+
+  /* Layout */
+  --container-portfolio: 73.75rem; /* 1180px */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  a:hover {
+    color: var(--color-brand);
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid var(--color-focus-ring);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .portfolio-wrap {
+    max-width: var(--container-portfolio);
+    margin-inline: auto;
+    padding-inline: 22px;
+  }
+
+  @media (width >= 45.0625rem) {
+    .portfolio-wrap {
+      padding-inline: 28px;
+    }
+  }
+
+  @media (width >= 59.4375rem) {
+    .portfolio-wrap {
+      padding-inline: 40px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
