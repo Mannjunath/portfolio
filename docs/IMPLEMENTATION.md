@@ -61,20 +61,20 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 
 ## Phase 3: Typed Portfolio Data Layer
 
-- [ ] Create `app/types/portfolio.ts` with interfaces for:
-  - [ ] `NavLink`, `SocialLink`, `FactItem`
-  - [ ] `ExpertiseItem`, `ProjectItem`, `ProjectVisualKey`, `DeploymentItem`
-  - [ ] `ExperienceItem`, `EducationItem`
-- [ ] Create `app/data/portfolio.ts` migrating 100% of text, metadata, and URLs from `index.html`:
-  - [ ] Navigation links (`#about`, `#expertise`, `#work`, `#experience`, `#contact`)
-  - [ ] Hero copy, CTA links, GitHub (`https://github.com/Mannjunath`), LinkedIn (`https://linkedin.com/in/manjunath-rs`), location (`Mysuru, India`)
-  - [ ] Key facts (`16+`, `Frontend`, `Enterprise`)
-  - [ ] About paragraphs & career focus callout note
-  - [ ] 4 technical expertise domains and all tags
-  - [ ] 4 selected projects (`CMS Page Builder`, `Sigma Portal`, `Multi-site commerce platform`, `Storefronts & modernization`) and tags
-  - [ ] 4 production deployment links (`APR Supply`, `Mallory`, `Billows`, `Seco`)
-  - [ ] 4 career timeline roles (`Unilog` Principal Engineer, `Diya Systems`, `Unilog` Senior Web Developer, `Hayasoft Technologies`) + Education (`University of Mysore`)
-  - [ ] Contact section copy & links (`mailto:r.s.mannju@gmail.com`, LinkedIn, GitHub)
+- [x] Create `app/types/portfolio.ts` with interfaces for:
+  - [x] `NavLink`, `SocialLink`, `FactItem`
+  - [x] `ExpertiseItem`, `ProjectItem`, `ProjectVisualKey`, `DeploymentItem`
+  - [x] `ExperienceItem`, `EducationItem`
+- [x] Create `app/data/portfolio.ts` migrating 100% of text, metadata, and URLs from `index.html`:
+  - [x] Navigation links (`#about`, `#expertise`, `#work`, `#experience`, `#contact`)
+  - [x] Hero copy, CTA links, GitHub (`https://github.com/Mannjunath`), LinkedIn (`https://linkedin.com/in/manjunath-rs`), location (`Mysuru, India`)
+  - [x] Key facts (`16+`, `Frontend`, `Enterprise`)
+  - [x] About paragraphs & career focus callout note
+  - [x] 4 technical expertise domains and all tags
+  - [x] 4 selected projects (`CMS Page Builder`, `Sigma Portal`, `Multi-site commerce platform`, `Storefronts & modernization`) and tags
+  - [x] 4 production deployment links (`APR Supply`, `Mallory`, `Billows`, `Seco`)
+  - [x] 4 career timeline roles (`Unilog` Principal Engineer, `Diya Systems`, `Unilog` Senior Web Developer, `Hayasoft Technologies`) + Education (`University of Mysore`)
+  - [x] Contact section copy & links (`mailto:r.s.mannju@gmail.com`, LinkedIn, GitHub)
 
 ---
 
