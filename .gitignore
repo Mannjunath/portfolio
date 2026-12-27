@@ -8,4 +8,5 @@ node_modules/
 .output/
 .nitro/
 .cache/
+dist
 dist/
