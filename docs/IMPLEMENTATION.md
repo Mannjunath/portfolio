@@ -102,24 +102,24 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 ## Phase 5: Shared UI & Bespoke Visual Components
 
 ### Shared UI (`app/components/ui/`)
-- [ ] `SectionKicker.vue` — uppercase blue kicker label (`13px`, `tracking-[1.5px]`)
-- [ ] `TagList.vue` — flex-wrapped pill badges (`bg-tag-bg`, `border-tag-border`, `text-tag-text`)
-- [ ] `ExpertiseCard.vue` — white bordered card with blue-tinted icon box, title, copy, `<TagList />`
-- [ ] `ProjectCard.vue` — white rounded card composing a visual slot/component + content body + `<TagList />`
-- [ ] `DeploymentsBanner.vue` — production deployments card with external links (`target="_blank" rel="noopener noreferrer"`)
-- [ ] `TimelineItem.vue` — timeline entry with circular blue node + halo, date, role, company, summary
+- [x] `SectionKicker.vue` — uppercase blue kicker label (`13px`, `tracking-[1.5px]`)
+- [x] `TagList.vue` — flex-wrapped pill badges (`bg-tag-bg`, `border-tag-border`, `text-tag-text`)
+- [x] `ExpertiseCard.vue` — white bordered card with blue-tinted icon box, title, copy, `<TagList />`
+- [x] `ProjectCard.vue` — white rounded card composing a visual slot/component + content body + `<TagList />`
+- [x] `DeploymentsBanner.vue` — production deployments card with external links (`target="_blank" rel="noopener noreferrer"`)
+- [x] `TimelineItem.vue` — timeline entry with circular blue node + halo, date, role, company, summary
 
 ### Bespoke Pure-CSS Visuals (`app/components/visuals/`)
-- [ ] `HeroIllustration.vue`:
-  - [ ] Dark navy card with subtle grid + blue radial glow background
-  - [ ] Top monospace meta (`MR / ENGINEERING`, `INDIA`) and bottom strip (`DESIGN · BUILD · EVOLVE`, `+`)
-  - [ ] Monogram `M.` using **effective** final cascade values (`padding: 0 10px 90px`, `clamp(7rem, 15vw, 12rem)`, `9rem` mobile)
-  - [ ] Tilted (`-3deg`) `architecture.ts` code terminal with syntax-highlighted `foundation` object
-  - [ ] `aria-label="Frontend architecture illustration"`
-- [ ] `CmsBuilderVisual.vue` — pastel blue (`#dce4ff`) window with sidebar widgets and dashed hero canvas (`aria-hidden="true"`)
-- [ ] `SigmaPortalVisual.vue` — pastel teal (`#cfe9e4`) dashboard with dark teal sidebar, KPI blocks, and table rows (`aria-hidden="true"`)
-- [ ] `MultiTenantVisual.vue` — pastel slate (`#dce1f0`) architecture diagram (`Console server` -> connector lines -> `Site A`, `Site B`, `Site C` + caption) (`aria-hidden="true"`)
-- [ ] `CommerceStoreVisual.vue` — pastel sand (`#f3e5cf`) storefront mockup with nav, search pill, bronze banner, and item cards (`aria-hidden="true"`)
+- [x] `HeroIllustration.vue`:
+  - [x] Dark navy card with subtle grid + blue radial glow background
+  - [x] Top monospace meta (`MR / ENGINEERING`, `INDIA`) and bottom strip (`DESIGN · BUILD · EVOLVE`, `+`)
+  - [x] Monogram `M.` using **effective** final cascade values (`padding: 0 10px 90px`, `clamp(7rem, 15vw, 12rem)`, `9rem` mobile)
+  - [x] Tilted (`-3deg`) `architecture.ts` code terminal with syntax-highlighted `foundation` object
+  - [x] `aria-label="Frontend architecture illustration"`
+- [x] `CmsBuilderVisual.vue` — pastel blue (`#dce4ff`) window with sidebar widgets and dashed hero canvas (`aria-hidden="true"`)
+- [x] `SigmaPortalVisual.vue` — pastel teal (`#cfe9e4`) dashboard with dark teal sidebar, KPI blocks, and table rows (`aria-hidden="true"`)
+- [x] `MultiTenantVisual.vue` — pastel slate (`#dce1f0`) architecture diagram (`Console server` -> connector lines -> `Site A`, `Site B`, `Site C` + caption) (`aria-hidden="true"`)
+- [x] `CommerceStoreVisual.vue` — pastel sand (`#f3e5cf`) storefront mockup with nav, search pill, bronze banner, and item cards (`aria-hidden="true"`)
 
 ---
 
