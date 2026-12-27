@@ -125,16 +125,16 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 
 ## Phase 6: Portfolio Sections & Home Page
 
-- [ ] Create `app/components/sections/HeroSection.vue` (`#home`)
-- [ ] Create `app/components/sections/FactsStrip.vue`
-- [ ] Create `app/components/sections/AboutSection.vue` (`#about`)
-- [ ] Create `app/components/sections/ExpertiseSection.vue` (`#expertise`)
-- [ ] Create `app/components/sections/WorkSection.vue` (`#work`)
-- [ ] Create `app/components/sections/ExperienceSection.vue` (`#experience`)
-- [ ] Create `app/components/sections/ContactSection.vue` (`#contact`)
-- [ ] Create `app/pages/index.vue`:
-  - [ ] Compose all 7 sections in exact order
-  - [ ] Add `useSeoMeta` for title, description, Open Graph, and Twitter tags
+- [x] Create `app/components/sections/HeroSection.vue` (`#home`)
+- [x] Create `app/components/sections/FactsStrip.vue`
+- [x] Create `app/components/sections/AboutSection.vue` (`#about`)
+- [x] Create `app/components/sections/ExpertiseSection.vue` (`#expertise`)
+- [x] Create `app/components/sections/WorkSection.vue` (`#work`)
+- [x] Create `app/components/sections/ExperienceSection.vue` (`#experience`)
+- [x] Create `app/components/sections/ContactSection.vue` (`#contact`)
+- [x] Create `app/pages/index.vue`:
+  - [x] Compose all 7 sections in exact order
+  - [x] Add `useSeoMeta` for title, description, Open Graph, and Twitter tags
 
 ---
 
