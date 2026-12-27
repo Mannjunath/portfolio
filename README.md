@@ -41,6 +41,12 @@ Generate the static production site into `.output/public`:
 npm run generate
 ```
 
+Or build using Nuxt's GitHub Pages preset (also emits `.nojekyll`):
+
+```bash
+npm run build:gh-pages
+```
+
 Preview the generated static output locally:
 
 ```bash
@@ -48,3 +54,25 @@ npx serve .output/public
 ```
 
 Deploy the `.output/public` directory to any static hosting provider such as GitHub Pages, Cloudflare Pages, Netlify, or Vercel.
+
+## CI/CD & GitHub Pages
+
+This repository uses GitHub Actions and Dependabot for automated validation, deployment, and dependency updates:
+
+- **Pull Request & Dev CI** (`.github/workflows/ci.yml`): Runs `npm ci`, `npm run typecheck`, `npm run build:gh-pages`, and verifies generated artifacts on every push to `dev` and every PR targeting `main` or `dev`.
+- **GitHub Pages Deployment** (`.github/workflows/deploy.yml`): Runs typecheck and static build on pushes to `main` (or manual `workflow_dispatch`) and deploys `.output/public` to GitHub Pages.
+- **Weekly Automated Updates** (`.github/dependabot.yml`): Opens weekly Monday PRs for `npm` packages and `github-actions` updates.
+
+### Enabling GitHub Pages
+
+1. Open **Settings → Pages** in the GitHub repository.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Push to `main` — the site publishes automatically to `https://mannjunath.github.io/portfolio/`.
+
+### Switching to Custom Domain (`manjunathrs.dev`)
+
+Both workflows automatically detect the base URL (`vars.NUXT_APP_BASE_URL` → `/` when `public/CNAME` exists → `/portfolio/` otherwise):
+
+1. Purchase `manjunathrs.dev` and configure DNS records pointing to GitHub Pages.
+2. Add `public/CNAME` containing `manjunathrs.dev` and push to `main`.
+3. Enable **Enforce HTTPS** under **Settings → Pages**.
