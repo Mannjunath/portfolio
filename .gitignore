@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+
+# Nuxt 4 build & cache outputs
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/

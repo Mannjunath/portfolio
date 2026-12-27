@@ -22,22 +22,22 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 
 ## Phase 1: Nuxt 4 + Tailwind CSS v4 Scaffolding
 
-- [ ] Create `package.json` with Nuxt 4 scripts (`dev`, `build`, `generate`, `preview`, `postinstall`, `typecheck`)
-- [ ] Install core dependencies:
-  - [ ] `nuxt@^4`
-  - [ ] `vue` & `vue-router`
-  - [ ] `tailwindcss@^4` & `@tailwindcss/vite@^4`
-  - [ ] `typescript` & `vue-tsc` (devDependencies)
-- [ ] Create `nuxt.config.ts`:
-  - [ ] Register `@tailwindcss/vite` in `vite.plugins`
-  - [ ] Register `css: ['~/assets/css/main.css']`
-  - [ ] Configure `components: [{ path: '~/components', pathPrefix: false }]`
-  - [ ] Configure `app.head` (`lang="en"`, title, description, `theme-color: #f8f9fc`, `/favicon.svg`)
-  - [ ] Set `compatibilityDate`
-- [ ] Create `tsconfig.json` extending `./.nuxt/tsconfig.json`
-- [ ] Update `.gitignore` with Nuxt 4 ignores (`.nuxt/`, `.output/`, `.nitro/`, `.cache/`, `dist/`)
-- [ ] Move `favicon.svg` to `public/favicon.svg`
-- [ ] Run `npx nuxt prepare` and confirm TypeScript types generate cleanly
+- [x] Create `package.json` with Nuxt 4 scripts (`dev`, `build`, `generate`, `preview`, `postinstall`, `typecheck`)
+- [x] Install core dependencies:
+  - [x] `nuxt@^4` (`^4.7.1`)
+  - [x] `vue` (`^3.5.48`) & `vue-router` (`^5.7.7`)
+  - [x] `tailwindcss@^4` (`^4.3.5`) & `@tailwindcss/vite@^4` (`^4.3.5`)
+  - [x] `typescript` (`^6.0.3`) & `vue-tsc` (`^3.4.5`) (devDependencies)
+- [x] Create `nuxt.config.ts`:
+  - [x] Register `@tailwindcss/vite` in `vite.plugins`
+  - [x] Register `css: ['~/assets/css/main.css']`
+  - [x] Configure `components: [{ path: '~/components', pathPrefix: false }]`
+  - [x] Configure `app.head` (`lang="en"`, title, description, `theme-color: #f8f9fc`, `/favicon.svg`)
+  - [x] Set `compatibilityDate` (`'2025-07-15'`)
+- [x] Create `tsconfig.json` extending `./.nuxt/tsconfig.json`
+- [x] Update `.gitignore` with Nuxt 4 ignores (`.nuxt/`, `.output/`, `.nitro/`, `.cache/`, `dist/`)
+- [x] Move `favicon.svg` to `public/favicon.svg`
+- [x] Run `npx nuxt prepare` and confirm TypeScript types generate cleanly (with `app/` created so `~` resolves to `../app`)
 
 ---
 
