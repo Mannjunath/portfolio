@@ -25,7 +25,7 @@ withDefaults(
       {{ portfolioData.site.brandMark }}
     </span>
     <span v-if="mutedInitials">
-      {{ portfolioData.site.firstName }}<span class="text-muted"> {{ portfolioData.site.initials }}</span>
+      {{ portfolioData.site.firstName }} <span class="text-muted">{{ portfolioData.site.initials }}</span>
     </span>
     <span v-else>{{ portfolioData.site.fullName }}</span>
   </a>

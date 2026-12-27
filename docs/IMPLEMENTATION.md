@@ -141,26 +141,26 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 ## Phase 7: Quality Assurance, Parity & Cleanup
 
 ### Build & Type Safety
-- [ ] Run `npm run typecheck` — zero TypeScript errors
-- [ ] Run `npm run dev` — verify zero console warnings, zero hydration mismatches, and working HMR
-- [ ] Run `npm run generate` — verify clean static output in `.output/public`
-- [ ] Run `npm run preview` — smoke test the generated static site
+- [x] Run `npm run typecheck` — zero TypeScript errors
+- [x] Run `npm run dev` — verified zero console warnings, zero errors, and zero hydration mismatches on `http://localhost:3001`
+- [x] Run `npm run generate` — verified clean static output in `.output/public` (4 routes prerendered)
+- [x] Smoke test the generated static site (`.output/public` served locally with all assets + `/favicon.svg` returning `200 OK`)
 
 ### Visual & Responsive Parity
-- [ ] Compare against Phase 0 reference screenshots at `1280px` (desktop), `900px` (tablet), and `390px` (mobile)
-- [ ] Verify sticky header blur, anchor smooth scrolling, and `88px` scroll offset for every nav link (`#about`, `#expertise`, `#work`, `#experience`, `#contact`, `#home`)
-- [ ] Verify all 4 project visual mockups and the hero terminal card render identically without overflow
+- [x] Compare against Phase 0 reference screenshots at `1280px` (desktop), `900px` (tablet), and `390px` (mobile) — 1:1 visual parity confirmed (fixed subtle header space in `BrandLogo.vue`)
+- [x] Verify sticky header blur (`backdrop-filter: blur(14px)`), anchor smooth scrolling, and `88px` scroll offset for every nav link (`#about`, `#expertise`, `#work`, `#experience`, `#contact`, `#home`)
+- [x] Verify all 4 project visual mockups and the hero terminal card render identically without overflow (added `w-full` on `HeroIllustration.vue` to eliminate `390px` mobile horizontal overflow)
 
 ### Accessibility & Links Audit
-- [ ] Keyboard-only navigation test (`Tab`, `Shift+Tab`, `Enter`, `Escape`):
-  - [ ] Skip link appears on first Tab and jumps to `#main`
-  - [ ] Focus rings visible on all links and buttons
-  - [ ] Mobile menu opens via keyboard, toggles `aria-expanded` & `aria-label`, closes on `Escape` and link selection
-- [ ] Verify `prefers-reduced-motion: reduce` disables smooth scroll and transitions
-- [ ] Verify all external links (`GitHub`, `LinkedIn`, `APR Supply`, `Mallory`, `Billows`, `Seco`) have `target="_blank" rel="noopener noreferrer"` and `mailto:r.s.mannju@gmail.com` works
-- [ ] Verify `/favicon.svg` loads properly in browser tab
+- [x] Keyboard-only navigation test (`Tab`, `Shift+Tab`, `Enter`, `Escape`):
+  - [x] Skip link appears on first Tab and jumps to `#main`
+  - [x] Focus rings visible on all links and buttons
+  - [x] Mobile menu opens via keyboard/click, toggles `aria-expanded` & `aria-label`, closes on `Escape` and link selection
+- [x] Verify `prefers-reduced-motion: reduce` disables smooth scroll (`auto`) and transitions (`none`)
+- [x] Verify all external links (`GitHub`, `LinkedIn`, `APR Supply`, `Mallory`, `Billows`, `Seco`) have `target="_blank" rel="noopener noreferrer"` and `mailto:r.s.mannju@gmail.com` is present
+- [x] Verify `/favicon.svg` loads properly (`200 OK`)
 
 ### Cleanup & Docs Update
-- [ ] Remove legacy root files (`index.html`, `styles.css`, `main.js`) once visual parity is confirmed
-- [ ] Update `README.md` with Nuxt 4 + Tailwind CSS v4 stack details, local dev commands (`npm install`, `npm run dev`), static build (`npm run generate`), and deployment instructions (`.output/public`)
-- [ ] Commit final migrated project to Git
+- [x] Remove legacy root files (`index.html`, `styles.css`, `main.js`) once visual parity is confirmed
+- [x] Update `README.md` with Nuxt 4 + Tailwind CSS v4 stack details, local dev commands (`npm install`, `npm run dev`), static build (`npm run generate`), and deployment instructions (`.output/public`)
+- [x] Commit final migrated project to Git

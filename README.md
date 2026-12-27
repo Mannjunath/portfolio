@@ -1,22 +1,50 @@
 # Manjunath R S — Portfolio
 
-Personal portfolio website showcasing my experience as a Principal Engineer, frontend architecture, product engineering and selected work.
+Personal portfolio website showcasing my experience as a Principal Engineer, frontend architecture, product engineering, and selected work.
 
-## Technology
-- HTML5
-- CSS3
-- Vanilla JavaScript
+## Tech Stack
 
-## Run locally
+- **Nuxt 4** (`app/` directory convention, Vue 3, TypeScript)
+- **Tailwind CSS v4** (via `@tailwindcss/vite` with CSS-first `@theme` design tokens)
+- **Static Site Generation (SSG)** via `nuxt generate`
 
-No dependencies or build step required. Open `index.html` directly or start a local server:
+## Project Structure
+
+- `app/assets/css/main.css` — Tailwind CSS v4 entry point, `@theme` tokens, base & reduced-motion styles
+- `app/types/portfolio.ts` & `app/data/portfolio.ts` — Strongly typed portfolio content
+- `app/composables/useMobileMenu.ts` — SSR-safe mobile navigation state and `Escape` key handler
+- `app/components/` — Modular `layout/`, `sections/`, `ui/`, and `visuals/` Vue components
+- `app/layouts/default.vue` & `app/pages/index.vue` — Page shell, sections composition, and SEO metadata
+- `public/favicon.svg` — Site icon
+- `docs/` — Migration plan, architecture, design system, and implementation checklist
+
+## Run Locally
+
+Install dependencies and start the development server:
 
 ```bash
-python3 -m http.server 8080
+npm install
+npm run dev
 ```
 
-Visit http://localhost:8080.
+Run TypeScript type checking:
 
-## Hosting
+```bash
+npm run typecheck
+```
 
-Publish the repository root (containing `index.html`) using a static hosting provider such as GitHub Pages, Netlify, or Cloudflare Pages. No build command is required.
+## Build & Hosting (Static)
+
+Generate the static production site into `.output/public`:
+
+```bash
+npm run generate
+```
+
+Preview the generated static output locally:
+
+```bash
+npx serve .output/public
+```
+
+Deploy the `.output/public` directory to any static hosting provider such as GitHub Pages, Cloudflare Pages, Netlify, or Vercel.
