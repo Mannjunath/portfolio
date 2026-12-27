@@ -27,7 +27,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'Manjunath R S — Principal Engineer specializing in frontend architecture, enterprise commerce and product engineering.',
+            'Manjunath R S — Principal Engineer specializing in frontend architecture, web and mobile engineering, enterprise commerce and product delivery.',
         },
         { name: 'theme-color', content: '#f8f9fc' },
       ],

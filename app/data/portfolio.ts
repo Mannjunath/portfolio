@@ -4,7 +4,7 @@ export const portfolioData: PortfolioData = {
   site: {
     title: 'Manjunath R S | Principal Engineer',
     description:
-      'Manjunath R S — Principal Engineer specializing in frontend architecture, enterprise commerce and product engineering.',
+      'Manjunath R S — Principal Engineer specializing in frontend architecture, web and mobile engineering, enterprise commerce and product delivery.',
     brandMark: 'M.',
     firstName: 'Manjunath',
     initials: 'R S',
@@ -25,7 +25,7 @@ export const portfolioData: PortfolioData = {
     headingLine2Prefix: 'that ',
     headingEmphasis: 'scales.',
     greeting: "Hi, I'm Manjunath R S.",
-    copy: 'I design and deliver maintainable, high-performance web applications, with a focus on frontend architecture, enterprise commerce and modern product experiences.',
+    copy: 'I design and deliver maintainable, high-performance web and mobile applications, with a focus on frontend architecture, enterprise commerce and modern product experiences.',
     primaryCta: { label: 'Explore my work', href: '#work' },
     secondaryCta: { label: 'Get in touch', href: '#contact' },
     social: [
@@ -45,7 +45,7 @@ export const portfolioData: PortfolioData = {
     kicker: 'ABOUT ME',
     headingLines: ['Engineering with', 'a long-term view.'],
     paragraphs: [
-      "I'm a Principal Engineer with over 16 years of experience building enterprise web applications and digital commerce platforms. My work connects product needs with thoughtful technical decisions — from modular UI systems and API integrations to multi-tenant architecture and release delivery.",
+      "I'm a Principal Engineer with over 16 years of experience building enterprise web applications, cross-platform mobile apps, and digital commerce platforms. My work connects product needs with thoughtful technical decisions — from modular UI systems and API integrations to multi-tenant architecture and CI/CD release delivery.",
       "I'm particularly passionate about making complex systems easier to evolve, building reusable components, improving performance, and supporting engineering teams through technical guidance. I'm also exploring AI-assisted workflows and AI-enabled product experiences.",
     ],
     note: 'Focused on the next step in my career: software and frontend architecture.',
@@ -54,15 +54,25 @@ export const portfolioData: PortfolioData = {
   expertise: {
     kicker: 'TECHNICAL EXPERTISE',
     heading: 'From interface to architecture.',
-    intro: 'The tools and engineering practices I bring to modern web products.',
+    intro: 'The tools and engineering practices I bring to modern web and mobile products.',
     items: [
       {
         id: 'frontend',
         icon: '</>',
-        title: 'Frontend engineering',
+        title: 'Frontend & mobile engineering',
         description:
-          'Composable, accessible and responsive interfaces built with modern frameworks.',
-        tags: ['Vue 3', 'Nuxt', 'React', 'TypeScript', 'Tailwind CSS', 'PrimeVue'],
+          'Composable, accessible web and mobile interfaces built with modern frameworks.',
+        tags: [
+          'Vue 3',
+          'Nuxt',
+          'React',
+          'Next.js',
+          'React Native',
+          'Expo',
+          'TypeScript',
+          'Tailwind CSS',
+          'PrimeVue',
+        ],
       },
       {
         id: 'architecture',
@@ -85,8 +95,8 @@ export const portfolioData: PortfolioData = {
         icon: '✳',
         title: 'AI & engineering practices',
         description:
-          'Using AI-assisted tooling alongside reviews, modernization and release coordination.',
-        tags: ['Codex', 'Claude Code', 'Gemini', 'Git', 'Agile', 'Code reviews'],
+          'Using AI-assisted tooling alongside CI/CD pipelines, code reviews, modernization and release coordination.',
+        tags: ['CI/CD', 'Codex', 'Claude Code', 'Gemini', 'Git', 'Agile', 'Code reviews'],
       },
     ],
   },
@@ -159,7 +169,7 @@ export const portfolioData: PortfolioData = {
         role: 'Principal Engineer',
         company: 'Unilog Content Solutions Pvt. Ltd.',
         summary:
-          'Lead frontend engineering and enterprise feature delivery, evolve modular UI systems, support multi-site architecture and coordinate releases.',
+          'Lead frontend engineering and enterprise feature delivery, evolve modular UI systems, support multi-site architecture and coordinate CI/CD releases.',
       },
       {
         id: 'diya-senior',
