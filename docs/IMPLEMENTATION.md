@@ -80,22 +80,22 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
 
 ## Phase 4: Core Layout, App Shell & Composables
 
-- [ ] Create `app/composables/useMobileMenu.ts`:
-  - [ ] Reactive `isOpen` state with `toggle()` and `close()`
-  - [ ] SSR-safe `Escape` key handler inside `onMounted` / `onBeforeUnmount`
-- [ ] Create `app/components/layout/BrandLogo.vue`:
-  - [ ] Blue `#264af2` `M.` monogram box + `Manjunath R S` label (with muted `R S` option in header)
-- [ ] Create `app/components/layout/SiteHeader.vue`:
-  - [ ] Sticky translucent bar (`rgba(248,249,252,0.95)`, `backdrop-blur-[14px]`, bottom border)
-  - [ ] Desktop inline links + dark `Contact` button (`#142030`, hover `#264af2`)
-  - [ ] Mobile hamburger button (`<= 720px`) with `aria-expanded`, `aria-label`, `aria-controls="nav-links"`
-  - [ ] Dropdown mobile menu panel that closes on link click or `Escape`
-- [ ] Create `app/components/layout/SiteFooter.vue`:
-  - [ ] Brand link (`#home`), dynamic SSR-safe copyright year (`© {currentYear} Manjunath R S`), and `Back to top` link
-- [ ] Create `app/layouts/default.vue`:
-  - [ ] Accessible skip-to-content link (`href="#main"`)
-  - [ ] `<SiteHeader />`, `<main id="main"><slot /></main>`, `<SiteFooter />`
-- [ ] Create `app/app.vue` rendering `<NuxtLayout><NuxtPage /></NuxtLayout>`
+- [x] Create `app/composables/useMobileMenu.ts`:
+  - [x] Reactive `isOpen` state with `toggle()` and `close()`
+  - [x] SSR-safe `Escape` key handler inside `onMounted` / `onBeforeUnmount`
+- [x] Create `app/components/layout/BrandLogo.vue`:
+  - [x] Blue `#264af2` `M.` monogram box + `Manjunath R S` label (with muted `R S` option in header)
+- [x] Create `app/components/layout/SiteHeader.vue`:
+  - [x] Sticky translucent bar (`rgba(248,249,252,0.95)`, `backdrop-blur-[14px]`, bottom border)
+  - [x] Desktop inline links + dark `Contact` button (`#142030`, hover `#264af2`)
+  - [x] Mobile hamburger button (`<= 720px`) with `aria-expanded`, `aria-label`, `aria-controls="nav-links"`
+  - [x] Dropdown mobile menu panel that closes on link click or `Escape`
+- [x] Create `app/components/layout/SiteFooter.vue`:
+  - [x] Brand link (`#home`), dynamic SSR-safe copyright year (`© {currentYear} Manjunath R S`), and `Back to top` link
+- [x] Create `app/layouts/default.vue`:
+  - [x] Accessible skip-to-content link (`href="#main"`)
+  - [x] `<SiteHeader />`, `<main id="main"><slot /></main>`, `<SiteFooter />`
+- [x] Create `app/app.vue` rendering `<NuxtLayout><NuxtPage /></NuxtLayout>`
 
 ---
 
