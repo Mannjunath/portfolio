@@ -1,17 +1,22 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   /* Fonts */
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  /* Brand & Surface Colors */
+  /* Brand & Surface Colors (Light defaults) */
   --color-surface: #f8f9fc;
   --color-surface-alt: #edf0f6;
+  --color-card: #ffffff;
+  --color-header-bg: rgba(248, 249, 252, 0.95);
   --color-ink: #142030;
   --color-muted: #5c6676;
   --color-brand: #264af2;
   --color-brand-hover: #1835cd;
+  --color-brand-solid: #264af2;
+  --color-brand-solid-hover: #1835cd;
   --color-brand-deep: #223c8d;
   --color-focus-ring: #6f92ff;
   --color-line: #dce1ea;
@@ -22,6 +27,8 @@
   --color-tag-border: #e1e5ef;
   --color-tag-text: #46516a;
   --color-timeline-line: #c3cce8;
+  --color-cta-nav-bg: #142030;
+  --color-cta-nav-text: #ffffff;
 
   /* Responsive Breakpoints (exact parity with legacy 720px and 950px max-width rules) */
   --breakpoint-nav: 45.0625rem; /* 721px */
@@ -29,6 +36,32 @@
 
   /* Layout */
   --container-portfolio: 73.75rem; /* 1180px */
+}
+
+/* Deep Navy Slate Dark Theme Token Overrides */
+.dark {
+  --color-surface: #0b1120;
+  --color-surface-alt: #10182b;
+  --color-card: #152036;
+  --color-header-bg: rgba(11, 17, 32, 0.9);
+  --color-ink: #eaf0fb;
+  --color-muted: #9aa8c4;
+  --color-brand: #5c82ff;
+  --color-brand-hover: #466ef5;
+  --color-brand-solid: #264af2;
+  --color-brand-solid-hover: #385cff;
+  --color-brand-deep: #b8cbff;
+  --color-focus-ring: #8aa8ff;
+  --color-line: #24324d;
+  --color-navy: #131f3a;
+  --color-tint-blue: #192748;
+  --color-tint-icon: #1b2a4d;
+  --color-tag-bg: #1c2944;
+  --color-tag-border: #2b3c5e;
+  --color-tag-text: #c5d2eb;
+  --color-timeline-line: #2c3e63;
+  --color-cta-nav-bg: #264af2;
+  --color-cta-nav-text: #ffffff;
 }
 
 @layer base {

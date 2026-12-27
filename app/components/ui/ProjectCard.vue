@@ -19,7 +19,7 @@ const visualMap: Record<ProjectVisualKey, Component> = {
 </script>
 
 <template>
-  <article class="overflow-hidden rounded-[11px] border border-line bg-white">
+  <article class="overflow-hidden rounded-[11px] border border-line bg-card">
     <component :is="visualMap[project.visual]" />
     <div class="p-[25px]">
       <span class="mb-[9px] block text-[12px] font-[750] tracking-[1px] text-brand">

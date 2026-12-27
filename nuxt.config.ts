@@ -31,6 +31,13 @@ export default defineNuxtConfig({
         },
         { name: 'theme-color', content: '#f8f9fc' },
       ],
+      script: [
+        {
+          innerHTML:
+            "(function(){try{var s=localStorage.getItem('theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d){r.classList.add('dark');r.style.colorScheme='dark';var m=document.querySelector('meta[name=\"theme-color\"]');if(m)m.setAttribute('content','#0b1120');}else{r.style.colorScheme='light';}}catch(e){}})();",
+          tagPosition: 'head',
+        },
+      ],
     },
   },
 })

@@ -7,7 +7,7 @@ defineProps<{
 </script>
 
 <template>
-  <article class="rounded-[10px] border border-line bg-white p-[26px]">
+  <article class="rounded-[10px] border border-line bg-card p-[26px]">
     <div
       class="mb-[19px] grid size-[43px] place-items-center rounded-[8px] bg-tint-icon text-[23px] font-bold text-brand"
     >

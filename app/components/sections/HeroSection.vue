@@ -34,13 +34,13 @@ const { hero } = portfolioData
       <div class="flex flex-wrap items-center gap-[12px]">
         <a
           :href="hero.primaryCta.href"
-          class="inline-flex min-h-[48px] items-center justify-center rounded-[7px] border border-transparent bg-brand px-[22px] py-[10px] text-[15px] font-[650] text-white transition-[background,color] duration-200 hover:bg-brand-hover hover:text-white"
+          class="inline-flex min-h-[48px] items-center justify-center rounded-[7px] border border-transparent bg-brand-solid px-[22px] py-[10px] text-[15px] font-[650] text-white transition-[background,color] duration-200 hover:bg-brand-solid-hover hover:text-white"
         >
           {{ hero.primaryCta.label }}
         </a>
         <a
           :href="hero.secondaryCta.href"
-          class="inline-flex min-h-[48px] items-center justify-center rounded-[7px] border border-line bg-white px-[22px] py-[10px] text-[15px] font-[650] transition-[background,color] duration-200 hover:border-brand hover:text-brand"
+          class="inline-flex min-h-[48px] items-center justify-center rounded-[7px] border border-line bg-card px-[22px] py-[10px] text-[15px] font-[650] text-ink transition-[background,border-color,color] duration-200 hover:border-brand hover:text-brand"
         >
           {{ hero.secondaryCta.label }}
         </a>
