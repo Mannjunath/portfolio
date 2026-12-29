@@ -11,6 +11,7 @@ useSeoMeta({
   ogTitle: portfolioData.site.title,
   ogDescription: portfolioData.site.description,
   ogUrl: 'https://manjunathrs.dev/',
+  ogImage: 'https://manjunathrs.dev/images/profile.jpg',
   ogType: 'website',
   twitterCard: 'summary',
 })
