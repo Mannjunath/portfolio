@@ -79,6 +79,10 @@ export interface PortfolioData {
   about: {
     kicker: string
     headingLines: [string, string]
+    photo: {
+      src: string
+      alt: string
+    }
     paragraphs: string[]
     note: string
   }

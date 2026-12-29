@@ -44,6 +44,10 @@ export const portfolioData: PortfolioData = {
   about: {
     kicker: 'ABOUT ME',
     headingLines: ['Engineering with', 'a long-term view.'],
+    photo: {
+      src: 'images/profile.jpg',
+      alt: 'Manjunath R S — Principal Engineer',
+    },
     paragraphs: [
       "I'm a Principal Engineer with over 16 years of experience building enterprise web applications, cross-platform mobile apps, and digital commerce platforms. My work connects product needs with thoughtful technical decisions — from modular UI systems and API integrations to multi-tenant architecture and CI/CD release delivery.",
       "I'm particularly passionate about making complex systems easier to evolve, building reusable components, improving performance, and supporting engineering teams through technical guidance. I'm also exploring AI-assisted workflows and AI-enabled product experiences.",
