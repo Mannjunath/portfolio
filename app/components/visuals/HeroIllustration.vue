@@ -1,7 +1,7 @@
 <template>
   <div
     aria-label="Frontend architecture illustration"
-    class="relative isolate flex aspect-[1.15] min-h-[350px] max-h-[430px] w-full flex-col justify-between overflow-hidden rounded-[12px] bg-navy p-[24px] text-white shadow-[0_16px_40px_rgba(26,44,81,0.14)] nav:aspect-[1/1.04] nav:min-h-[390px] nav:max-h-none tablet:min-h-[430px]"
+    class="relative isolate flex aspect-[1.15] min-h-[350px] max-h-[430px] w-full flex-col justify-between overflow-hidden rounded-[12px] bg-navy p-[24px] text-white shadow-[0_16px_40px_rgba(26,44,81,0.14)] dark:border dark:border-line dark:shadow-[0_20px_48px_rgba(0,0,0,0.45)] nav:aspect-[1/1.04] nav:min-h-[390px] nav:max-h-none tablet:min-h-[430px]"
   >
     <div class="art-grid" aria-hidden="true" />
 

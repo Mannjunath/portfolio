@@ -10,7 +10,7 @@ defineProps<{
   <article class="relative pb-[26px]">
     <span
       aria-hidden="true"
-      class="absolute top-[7px] -left-[38px] size-[12px] rounded-full bg-brand shadow-[0_0_0_4px_#edf0f6]"
+      class="absolute top-[7px] -left-[38px] size-[12px] rounded-full bg-brand shadow-[0_0_0_4px_var(--color-surface-alt)]"
     />
     <span class="text-[12px] font-[750] tracking-[1px] text-brand">
       {{ item.period }}

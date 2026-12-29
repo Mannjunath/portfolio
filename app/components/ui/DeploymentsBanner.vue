@@ -9,7 +9,7 @@ defineProps<{
 </script>
 
 <template>
-  <div class="mt-[24px] rounded-[10px] border border-line bg-white p-[23px]">
+  <div class="mt-[24px] rounded-[10px] border border-line bg-card p-[23px]">
     <h3 class="mt-0 mb-[10px] text-[17px] leading-[1.25] font-bold tracking-[-0.6px]">
       {{ heading }}
     </h3>

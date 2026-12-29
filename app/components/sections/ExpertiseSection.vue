@@ -7,7 +7,7 @@ const { expertise } = portfolioData
 <template>
   <section
     id="expertise"
-    class="border-y border-line bg-surface-alt py-[52px] nav:py-[65px] tablet:py-[86px]"
+    class="surface-alt-textured border-y border-line bg-surface-alt py-[52px] nav:py-[65px] tablet:py-[86px]"
   >
     <div class="portfolio-wrap">
       <SectionKicker>{{ expertise.kicker }}</SectionKicker>
