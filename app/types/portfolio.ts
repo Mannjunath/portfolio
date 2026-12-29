@@ -39,11 +39,6 @@ export interface ProjectItem {
   featured?: boolean
 }
 
-export interface DeploymentItem {
-  name: string
-  href: string
-}
-
 export interface ExperienceItem {
   id: string
   period: string
@@ -99,9 +94,10 @@ export interface PortfolioData {
     intro: string
     projects: ProjectItem[]
     deployments: {
+      badge: string
       heading: string
       description: string
-      items: DeploymentItem[]
+      highlights: string[]
     }
   }
   experience: {
