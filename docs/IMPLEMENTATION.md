@@ -67,7 +67,7 @@ Use this checklist to execute the migration from the static HTML/CSS/JS portfoli
   - [x] `ExperienceItem`, `EducationItem`
 - [x] Create `app/data/portfolio.ts` migrating 100% of text, metadata, and URLs from `index.html`:
   - [x] Navigation links (`#about`, `#expertise`, `#work`, `#experience`, `#contact`)
-  - [x] Hero copy, CTA links, GitHub (`https://github.com/Mannjunath`), LinkedIn (`https://linkedin.com/in/manjunath-rs`), location (`Mysuru, India`)
+  - [x] Hero copy, CTA links, GitHub (`https://github.com/manjunath-rs`), LinkedIn (`https://linkedin.com/in/manjunath-rs`), location (`Mysuru, India`)
   - [x] Key facts (`16+`, `Frontend`, `Enterprise`)
   - [x] About paragraphs & career focus callout note
   - [x] 4 technical expertise domains and all tags

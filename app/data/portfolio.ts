@@ -29,7 +29,7 @@ export const portfolioData: PortfolioData = {
     primaryCta: { label: 'Explore my work', href: '#work' },
     secondaryCta: { label: 'Get in touch', href: '#contact' },
     social: [
-      { label: 'GitHub', href: 'https://github.com/Mannjunath' },
+      { label: 'GitHub', href: 'https://github.com/manjunath-rs' },
       { label: 'LinkedIn', href: 'https://linkedin.com/in/manjunath-rs' },
     ],
     location: 'Mysuru, India',
@@ -214,7 +214,7 @@ export const portfolioData: PortfolioData = {
     },
     github: {
       label: 'View GitHub profile',
-      href: 'https://github.com/Mannjunath',
+      href: 'https://github.com/manjunath-rs',
     },
   },
 }

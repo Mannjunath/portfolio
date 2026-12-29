@@ -67,7 +67,7 @@ This repository uses GitHub Actions and Dependabot for automated validation, dep
 
 1. Open **Settings → Pages** in the GitHub repository.
 2. Under **Build and deployment → Source**, choose **GitHub Actions**.
-3. Push to `main` — the site publishes automatically to `https://mannjunath.github.io/portfolio/`.
+3. Push to `main` — the site publishes automatically to `https://manjunath-rs.github.io/portfolio/`.
 
 ### Switching to Custom Domain (`manjunathrs.dev`)
 
