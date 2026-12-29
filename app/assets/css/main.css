@@ -30,6 +30,13 @@
   --color-cta-nav-bg: #142030;
   --color-cta-nav-text: #ffffff;
 
+  /* Background Textures (Light defaults) */
+  --texture-dot: rgba(20, 32, 48, 0.11);
+  --texture-grid: rgba(20, 32, 48, 0.045);
+  --texture-glow: rgba(38, 74, 242, 0.08);
+  --texture-glow-soft: rgba(99, 132, 255, 0.045);
+  --texture-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+
   /* Responsive Breakpoints (exact parity with legacy 720px and 950px max-width rules) */
   --breakpoint-nav: 45.0625rem; /* 721px */
   --breakpoint-tablet: 59.4375rem; /* 951px */
@@ -62,6 +69,13 @@
   --color-timeline-line: #2c3e63;
   --color-cta-nav-bg: #264af2;
   --color-cta-nav-text: #ffffff;
+
+  /* Background Textures (Dark overrides) */
+  --texture-dot: rgba(148, 175, 232, 0.13);
+  --texture-grid: rgba(148, 175, 232, 0.055);
+  --texture-glow: rgba(56, 98, 255, 0.15);
+  --texture-glow-soft: rgba(92, 130, 255, 0.07);
+  --texture-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
 }
 
 @layer base {
@@ -73,6 +87,13 @@
   body {
     margin: 0;
     background-color: var(--color-surface);
+    background-image:
+      var(--texture-noise),
+      radial-gradient(ellipse 75% 520px at 80% 0%, var(--texture-glow), transparent 72%),
+      radial-gradient(ellipse 55% 440px at 10% 6%, var(--texture-glow-soft), transparent 70%),
+      radial-gradient(circle, var(--texture-dot) 0.75px, transparent 1px);
+    background-size: 160px 160px, 100% 100%, 100% 100%, 8px 8px;
+    background-repeat: repeat, no-repeat, no-repeat, repeat;
     color: var(--color-ink);
     font-family: var(--font-sans);
     line-height: 1.6;
@@ -94,6 +115,23 @@
     max-width: var(--container-portfolio);
     margin-inline: auto;
     padding-inline: 22px;
+  }
+
+  .surface-alt-textured {
+    background-image:
+      var(--texture-noise),
+      linear-gradient(90deg, var(--texture-grid) 1px, transparent 1px),
+      linear-gradient(var(--texture-grid) 1px, transparent 1px);
+    background-size: 160px 160px, 12px 12px, 12px 12px;
+    background-position: 0 0, center top, center top;
+  }
+
+  .surface-navy-textured {
+    background-image:
+      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      radial-gradient(ellipse at 82% 20%, rgba(38, 74, 242, 0.28), transparent 64%);
+    background-size: 12px 12px, 12px 12px, 100% 100%;
   }
 
   @media (width >= 45.0625rem) {

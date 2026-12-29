@@ -10,7 +10,7 @@ const { contact } = portfolioData
     class="portfolio-wrap py-[42px] nav:py-[65px]"
   >
     <div
-      class="grid grid-cols-1 items-center gap-[24px] rounded-[13px] bg-navy px-[22px] py-[28px] text-white dark:border dark:border-line nav:grid-cols-[1fr_auto] nav:gap-[40px] nav:p-[45px]"
+      class="surface-navy-textured grid grid-cols-1 items-center gap-[24px] rounded-[13px] bg-navy px-[22px] py-[28px] text-white dark:border dark:border-line nav:grid-cols-[1fr_auto] nav:gap-[40px] nav:p-[45px]"
     >
       <div>
         <SectionKicker light>{{ contact.kicker }}</SectionKicker>

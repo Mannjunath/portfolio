@@ -7,7 +7,7 @@ const { experience } = portfolioData
 <template>
   <section
     id="experience"
-    class="border-y border-line bg-surface-alt py-[52px] nav:py-[65px] tablet:py-[86px]"
+    class="surface-alt-textured border-y border-line bg-surface-alt py-[52px] nav:py-[65px] tablet:py-[86px]"
   >
     <div
       class="portfolio-wrap grid grid-cols-1 gap-[20px] nav:grid-cols-[1fr_1.4fr] nav:gap-[40px] tablet:gap-[70px]"
