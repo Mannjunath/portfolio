@@ -31,9 +31,10 @@ const { work } = portfolioData
     </div>
 
     <DeploymentsBanner
+      :badge="work.deployments.badge"
       :heading="work.deployments.heading"
       :description="work.deployments.description"
-      :items="work.deployments.items"
+      :highlights="work.deployments.highlights"
     />
   </section>
 </template>

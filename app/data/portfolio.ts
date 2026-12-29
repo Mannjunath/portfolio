@@ -145,14 +145,16 @@ export const portfolioData: PortfolioData = {
       },
     ],
     deployments: {
-      heading: 'Selected production deployments',
+      badge: 'CURRENT FOCUS · CORE PRODUCT',
+      heading: 'Core product & golden-image platform',
       description:
-        'Enterprise storefronts supported through product engineering and delivery work.',
-      items: [
-        { name: 'APR Supply', href: 'https://aprsupply.com' },
-        { name: 'Mallory', href: 'https://mallory.com' },
-        { name: 'Billows', href: 'https://billows.com' },
-        { name: 'Seco', href: 'https://seco.us' },
+        'Currently focused on evolving our core commerce product — a standardized, production-ready golden-image baseline that we roll out to new enterprise customers with tailored frontend customization, theming, and extensible UI modules.',
+      highlights: [
+        'Golden-image baseline',
+        'Customer frontend customization',
+        'Repeatable rollouts',
+        'Theming & UI extensibility',
+        'Core product architecture',
       ],
     },
   },

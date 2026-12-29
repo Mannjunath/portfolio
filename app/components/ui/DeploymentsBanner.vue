@@ -1,32 +1,26 @@
 <script setup lang="ts">
-import type { DeploymentItem } from '~/types/portfolio'
-
 defineProps<{
+  badge: string
   heading: string
   description: string
-  items: DeploymentItem[]
+  highlights: string[]
 }>()
 </script>
 
 <template>
-  <div class="mt-[24px] rounded-[10px] border border-line bg-card p-[23px]">
-    <h3 class="mt-0 mb-[10px] text-[17px] leading-[1.25] font-bold tracking-[-0.6px]">
+  <div class="mt-[24px] rounded-[10px] border border-line bg-card p-[24px] nav:p-[28px]">
+    <div
+      class="mb-[8px] flex items-center gap-[8px] text-[12px] font-[750] tracking-[1.2px] text-brand"
+    >
+      <span class="inline-block size-[7px] shrink-0 rounded-full bg-brand" />
+      {{ badge }}
+    </div>
+    <h3 class="mt-0 mb-[8px] text-[20px] leading-[1.25] font-bold tracking-[-0.5px]">
       {{ heading }}
     </h3>
-    <div class="flex flex-wrap gap-[12px]">
-      <a
-        v-for="item in items"
-        :key="item.href"
-        :href="item.href"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-[14px] font-[650] text-brand underline underline-offset-[3px]"
-      >
-        {{ item.name }}
-      </a>
-    </div>
-    <p class="mt-[9px] mb-0 text-[14px] text-muted">
+    <p class="mt-0 mb-[16px] max-w-[780px] text-[15px] leading-[1.65] text-muted">
       {{ description }}
     </p>
+    <TagList :tags="highlights" />
   </div>
 </template>
